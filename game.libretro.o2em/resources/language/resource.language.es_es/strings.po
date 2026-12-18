@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.o2em\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2020-08-14 00:19i\n"
-"PO-Revision-Date: 2026-12-15 11:52+0000\n"
+"PO-Revision-Date: 2026-12-18 18:02+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-o2em/es_es/>\n"
 "Language: es_es\n"
@@ -23,7 +23,7 @@ msgstr "Magnavox - Odyssey2 / Philips Videopac+ (O2EM)"
 
 msgctxt "Addon Description"
 msgid "O2EM is an Odyssey² / VideoPac emulator.[CR][CR]Place [I]o2rom.bin[/I] (required) in your userdata folder."
-msgstr "O2EM es un emulador de Odyssey² / VideoPac.[CR][CR]Coloca [I]o2rom.bin[/I] (requerido) en tu carpeta userdata."
+msgstr "O2EM es un emulador de Odyssey² / VideoPac.[CR][CR]Colocar [I]o2rom.bin[/I] (obligatorio) en la carpeta userdata."
 
 msgctxt "#30001"
 msgid "Emulated Hardware (Restart)"
@@ -31,15 +31,15 @@ msgstr "Hardware Emulado (Reiniciar)"
 
 msgctxt "#30002"
 msgid "Console Region (Restart)"
-msgstr "Región Consola (Reiniciar)"
+msgstr "Región de la Consola (Reiniciar)"
 
 msgctxt "#30003"
 msgid "Swap Gamepads"
-msgstr "Intercambiar Gamepads"
+msgstr "Intercambiar Mandos"
 
 msgctxt "#30004"
 msgid "Virtual KBD Transparency"
-msgstr "Transparencia Virtual de KBD"
+msgstr "Transparencia del Teclado Virtual"
 
 msgctxt "#30005"
 msgid "Crop Overscan"
@@ -47,7 +47,7 @@ msgstr "Recortar Overscan"
 
 msgctxt "#30006"
 msgid "Interframe Blending"
-msgstr "Mezcla de Fotogramas"
+msgstr "Mezcla Entre Fotogramas"
 
 msgctxt "#30007"
 msgid "Audio Volume"
@@ -63,123 +63,123 @@ msgstr "Filtro de Audio"
 
 msgctxt "#30010"
 msgid "Audio Filter Level"
-msgstr "Nivel de Filtro de Audio"
+msgstr "Nivel del Filtro de Audio"
 
 msgctxt "#30011"
 msgid "Specify which console hardware to emulate. Requires the corresponding bios file to be present in the frontend 'system' directory (o2rom.bin, c52.bin, g7400.bin, jopac.bin)."
-msgstr ""
+msgstr "Indica qué hardware de consola se emula. Requiere que el archivo de bios correspondiente esté en el directorio 'system' del frontend (o2rom.bin, c52.bin, g7400.bin, jopac.bin)."
 
 msgctxt "#30012"
 msgid "Odyssey 2 (NTSC)"
-msgstr ""
+msgstr "Odyssey 2 (NTSC)"
 
 msgctxt "#30013"
 msgid "Videopac G7000 (European)"
-msgstr ""
+msgstr "Videopac G7000 (Europeo)"
 
 msgctxt "#30014"
 msgid "Videopac+ G7400 (European)"
-msgstr ""
+msgstr "Videopac+ G7400 (Europeo)"
 
 msgctxt "#30015"
 msgid "Videopac+ G7400 (French)"
-msgstr ""
+msgstr "Videopac+ G7400 (Francés)"
 
 msgctxt "#30016"
 msgid "Specify which region the system is from. 'Auto' chooses the correct region based on emulated hardware. 'NTSC' is 60hz, 'PAL' is 50hz. Games may run abnormally if the wrong region is selected, and the setting my be overridden if the current content is incompatible."
-msgstr ""
+msgstr "Indica de qué región es el sistema. 'Automático' elige la región correcta según el hardware emulado. 'NTSC' es 60hz y 'PAL' es 50hz. Los juegos pueden funcionar de forma anómala si se selecciona una región incorrecta, y el ajuste puede anularse si el contenido actual es incompatible."
 
 msgctxt "#30017"
 msgid "Auto"
-msgstr ""
+msgstr "Automático"
 
 msgctxt "#30018"
 msgid "Swap inputs from the two connected controllers of the emulated console. Required for games such as UFO and P.T. Barnum's Acrobats, which accept player 1 input from the second controller."
-msgstr ""
+msgstr "Intercambia las entradas de los dos mandos conectados a la consola emulada. Es necesario en juegos como UFO y P.T. Barnum's Acrobats, que aceptan la entrada del jugador 1 desde el segundo mando."
 
 msgctxt "#30019"
 msgid "Set transparency level of the virtual on-screen keyboard."
-msgstr ""
+msgstr "Indica el nivel de transparencia del teclado virtual en pantalla."
 
 msgctxt "#30020"
 msgid "0%"
-msgstr ""
+msgstr "0%"
 
 msgctxt "#30021"
 msgid "25%"
-msgstr ""
+msgstr "25%"
 
 msgctxt "#30022"
 msgid "50%"
-msgstr ""
+msgstr "50%"
 
 msgctxt "#30023"
 msgid "75%"
-msgstr ""
+msgstr "75%"
 
 msgctxt "#30024"
 msgid "Remove the border around the edges of the screen, typically unused by games and hidden by the bezel of a standard-definition television."
-msgstr ""
+msgstr "Elimina el borde alrededor de la pantalla, que normalmente los juegos no usan y que queda oculto por el marco de un televisor de definición estándar."
 
 msgctxt "#30025"
 msgid "Simulate CRT phosphor ghosting effects. 'Simple' performs a 50:50 mix of the current and previous frames. 'Ghosting' accumulates pixels from multiple successive frames. May be used to alleviate screen flicker."
-msgstr ""
+msgstr "Simula los efectos fantasma del fósforo de los CRT. 'Simple' hace una mezcla 50:50 del fotograma actual y el anterior. 'Fantasma' acumula píxeles de varios fotogramas sucesivos. Puede usarse para reducir el parpadeo de la pantalla."
 
 msgctxt "#30026"
 msgid "Simple"
-msgstr ""
+msgstr "Simple"
 
 msgctxt "#30027"
 msgid "Ghosting (65%)"
-msgstr ""
+msgstr "Fantasma (65%)"
 
 msgctxt "#30028"
 msgid "Ghosting (75%)"
-msgstr ""
+msgstr "Fantasma (75%)"
 
 msgctxt "#30029"
 msgid "Ghosting (85%)"
-msgstr ""
+msgstr "Fantasma (85%)"
 
 msgctxt "#30030"
 msgid "Ghosting (95%)"
-msgstr ""
+msgstr "Fantasma (95%)"
 
 msgctxt "#30031"
 msgid "Set output audio volume level."
-msgstr ""
+msgstr "Indica el nivel de volumen de la salida de audio."
 
 msgctxt "#30032"
 msgid "5%"
-msgstr ""
+msgstr "5%"
 
 msgctxt "#30033"
 msgid "10%"
-msgstr ""
+msgstr "10%"
 
 msgctxt "#30034"
 msgid "15%"
-msgstr ""
+msgstr "15%"
 
 msgctxt "#30035"
 msgid "20%"
-msgstr ""
+msgstr "20%"
 
 msgctxt "#30036"
 msgid "30%"
-msgstr ""
+msgstr "30%"
 
 msgctxt "#30037"
 msgid "35%"
-msgstr ""
+msgstr "35%"
 
 msgctxt "#30038"
 msgid "40%"
-msgstr ""
+msgstr "40%"
 
 msgctxt "#30039"
 msgid "45%"
-msgstr ""
+msgstr "45%"
 
 msgctxt "#30040"
 msgid "55%"
@@ -199,43 +199,43 @@ msgstr "70%"
 
 msgctxt "#30044"
 msgid "80%"
-msgstr ""
+msgstr "80%"
 
 msgctxt "#30045"
 msgid "85%"
-msgstr ""
+msgstr "85%"
 
 msgctxt "#30046"
 msgid "90%"
-msgstr ""
+msgstr "90%"
 
 msgctxt "#30047"
 msgid "95%"
-msgstr ""
+msgstr "95%"
 
 msgctxt "#30048"
 msgid "100%"
-msgstr ""
+msgstr "100%"
 
 msgctxt "#30049"
 msgid "Set output volume level of 'The Voice' speech samples. The voice sampleset WAV files must be placed in the frontend 'system/voice' directory."
-msgstr ""
+msgstr "Indica el nivel de volumen de salida de las muestras de voz de 'The Voice'. Los archivos WAV del conjunto de muestras de voz deben estar en el directorio 'system/voice' del frontend."
 
 msgctxt "#30050"
 msgid "Apply a low pass audio filter to soften the 'harsh' sound effects produced by most Odyssey2/Videopac+ games."
-msgstr ""
+msgstr "Aplica un filtro de audio paso bajo para suavizar los efectos de sonido 'estridentes' de la mayoría de juegos de Odyssey2/Videopac+."
 
 msgctxt "#30051"
 msgid "Specify the cut-off frequency of the low pass audio filter. A higher value increases the perceived 'strength' of the filter, since a wider range of the high frequency spectrum is attenuated."
-msgstr ""
+msgstr "Indica la frecuencia de corte del filtro de audio paso bajo. Un valor más alto aumenta la 'intensidad' percibida del filtro, ya que se atenúa un rango más amplio del espectro de altas frecuencias."
 
 msgctxt "#30052"
 msgid "NTSC"
-msgstr ""
+msgstr "NTSC"
 
 msgctxt "#30053"
 msgid "PAL"
-msgstr ""
+msgstr "PAL"
 
 #~ msgctxt "#30000"
 #~ msgid "Settings"
